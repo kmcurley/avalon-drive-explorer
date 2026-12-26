@@ -7,8 +7,8 @@
  */
 (() => {
   const params = new URLSearchParams(window.location.search);
-  const defaultFolderId = "1nZN_ZnTFAfmG0do1vhFoTv87Jxjhp-iu";
-  const defaultFolderName = "Document Library";
+  const defaultFolderId = "1VtZeCpIfhf7WyURGATXuRuUNvLVwruvj";
+  const defaultFolderName = "Document/Image Backup";
 
   window.DRIVE_EXPLORER_CONFIG = {
     API_KEY: "AIzaSyDXyata1Tk1ooowyLkcqpIPBU2076BFSxY", 
